@@ -1,7 +1,7 @@
 import { defineConfig } from "vite";
 
 export default defineConfig({
-  base: "/Personal_Website/",
+  base: "/Personal-Website/",
   esbuild: {
     jsx: "automatic"
   },
