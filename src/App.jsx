@@ -16,8 +16,8 @@ export default function JingLiuAcademicWebsite() {
 
   const email = "m13856510365@gmail.com";
   const base = import.meta.env?.BASE_URL || "/Personal_Website/";
-  const portraitUrl = `${base}avatar.jpg`;
-  const pdfUrl = `${base}JingLIU_RA_CV.pdf`;
+  const portraitUrl = `${base}liujing.jpg`;
+  const pdfUrl = `${base}liujing_cv.pdf`;
 
   useEffect(() => {
     return () => window.clearTimeout(copyTimer.current);
